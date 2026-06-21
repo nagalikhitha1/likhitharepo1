@@ -1,0 +1,22 @@
+Final Workshop Assignment
+Section 1: Agentic AI
+Explain in Detail
+What is Agentic AI? 
+Difference between LLM and Agent? 
+ReAct Framework 
+Multi-Agent Architecture 
+Agent Memory Types
+Section 2: RAG
+Explain
+RAG Architecture 
+Chunking 
+Embeddings 
+Vector Databases 
+Citation-Based Retrieval
+Section 3: Production AI
+Explain
+Guardrails 
+Evaluation 
+Monitoring 
+Human-in-the-Loop 
+Deployment Architecture 
